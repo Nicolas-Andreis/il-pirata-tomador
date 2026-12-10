@@ -1,0 +1,20 @@
+node_modules/
+dist/
+coverage/
+*.tsbuildinfo
+.env
+.env.*
+test-results/
+playwright-report/
+
+# Vistas previas generadas para mirar (no se versionan)
+vista-previa/
+
+# Uso interno: queda solo en la PC, nunca va al repo público (notas, fotos, red del local, maqueta).
+CLAUDE.md
+PLAN.md
+PROMPT-INICIO.md
+docs/
+diseno/
+referencias/
+datos/

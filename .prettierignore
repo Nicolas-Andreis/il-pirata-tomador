@@ -1,0 +1,12 @@
+pnpm-lock.yaml
+coverage/
+dist/
+
+# Documentación, datos y referencias de Nico: se respetan tal cual están.
+CLAUDE.md
+PLAN.md
+PROMPT-INICIO.md
+docs/
+datos/
+diseno/
+referencias/

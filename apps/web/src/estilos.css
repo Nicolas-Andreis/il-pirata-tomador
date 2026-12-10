@@ -1,0 +1,62 @@
+@import 'tailwindcss';
+@import '@fontsource-variable/inter';
+@import '@fontsource/anton';
+
+/* Identidad de docs/diseno.md: rojo solo en acciones principales, fondo gris claro, superficies blancas. */
+@theme {
+  --font-sans: 'Inter Variable', system-ui, sans-serif;
+  --font-marca: 'Anton', Impact, sans-serif;
+
+  --color-fondo: #f4f4f5;
+  --color-superficie: #ffffff;
+  --color-superficie-2: #fafafa;
+  --color-borde: #e4e4e7;
+  --color-borde-2: #d4d4d8;
+  --color-texto: #1f1f1f;
+  --color-texto-2: #52525b;
+  --color-texto-3: #71717a;
+
+  --color-rojo: #ed1c24;
+  --color-rojo-hover: #d4141b;
+  --color-rojo-texto: #c8161d;
+  --color-rojo-fondo: #fef2f2;
+  --color-verde: #15803d;
+  --color-verde-fondo: #f0fdf4;
+  --color-ambar: #b45309;
+  --color-ambar-fondo: #fffbeb;
+  --color-azul: #1d4ed8;
+  --color-azul-fondo: #eff6ff;
+  --color-oscuro: #1f1f1f;
+  --color-foco: #ffb703;
+
+  --radius-caja: 10px;
+  --shadow-suave: 0 1px 2px rgb(0 0 0 / 0.06), 0 1px 3px rgb(0 0 0 / 0.08);
+}
+
+@layer base {
+  html,
+  body,
+  #raiz {
+    height: 100%;
+  }
+
+  body {
+    @apply bg-fondo text-texto font-sans antialiased;
+    font-size: 15px;
+    font-variant-numeric: tabular-nums;
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--color-foco);
+    outline-offset: 2px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}

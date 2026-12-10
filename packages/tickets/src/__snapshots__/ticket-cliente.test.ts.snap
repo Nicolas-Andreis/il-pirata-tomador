@@ -1,0 +1,67 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`armarTicketCliente > delivery a cobrar: dirección y teléfono grandes, vuelto invertido y LLEVAR POSNET al pie 1`] = `
+"[LOGO]
+normal      |          Lamadrid 360 · Bahía Blanca           |
+[SEPARADOR]
+doble       |M1-008             21:05|
+normal      |DELIVERY · 09/12/2026 · Mostrador 1             |
+[SEPARADOR]
+doble       |CALLE PRUEBA 123        |
+doble       |TEL 291 000-0000        |
+doble       |OBS: TIMBRE ROTO        |
+[SEPARADOR]
+doble       |1 MEDIA NAPOLITANA      |
+normal      |                                         $14.400|
+doble       |6 CARNE SUAVE           |
+normal      |                                         $18.600|
+doble  NSI  |» 1 HELADO BON O BON    |
+normal      |                                         $10.000|
+[SEPARADOR]
+normal      |Subtotal                                 $43.000|
+normal      |Envío                                     $1.600|
+doble       |TOTAL            $44.600|
+[SEPARADOR]
+doble       |        A COBRAR        |
+doble       |PAGA CON         $40.000|
+[SEPARADOR]
+doble  I    |     LLEVAR POSNET      |
+[SEPARADOR]
+normal      |            ¡Gracias por elegirnos!             |
+normal      |             No válido como factura             |
+[CORTE]"
+`;
+
+exports[`armarTicketCliente > mostrador cobrado con descuento: bebidas resaltadas y precio por renglón 1`] = `
+"[LOGO]
+normal      |          Lamadrid 360 · Bahía Blanca           |
+[SEPARADOR]
+doble       |M1-007             21:05|
+normal      |MOSTRADOR · 09/12/2026 · Mostrador 1            |
+[SEPARADOR]
+doble       |JULI                    |
+normal      |Obs: para las 21:30                             |
+[SEPARADOR]
+doble       |1 MUZZARELLA            |
+normal N    |  + ADIC. PANCETA                               |
+normal      |                                         $30.800|
+doble       |2 MEDIA FUGAZZA         |
+normal      |                                         $27.600|
+doble  NSI  |» 1 COCA COLA 1,5 L     |
+normal      |                                          $5.500|
+[SEPARADOR]
+normal      |Subtotal                                 $63.900|
+normal      |Desc. Lunes 25%                         -$14.600|
+doble       |TOTAL            $49.300|
+[SEPARADOR]
+doble  I    |         PAGADO         |
+normal N    |Transferencia MP                         $49.300|
+[SEPARADOR]
+triple      |      JULI      |
+[SEPARADOR]
+triple I    | PARA LAS 21:30 |
+[SEPARADOR]
+normal      |            ¡Gracias por elegirnos!             |
+normal      |             No válido como factura             |
+[CORTE]"
+`;

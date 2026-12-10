@@ -1,0 +1,21 @@
+{
+  "name": "@pirata/dominio",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Tipos, esquemas y cálculos puros del tomador de pedidos (sin I/O)",
+  "type": "module",
+  "exports": {
+    ".": {
+      "fuente": "./src/index.ts",
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json",
+    "build": "tsc -p tsconfig.build.json"
+  },
+  "dependencies": {
+    "zod": "4.6.7"
+  }
+}

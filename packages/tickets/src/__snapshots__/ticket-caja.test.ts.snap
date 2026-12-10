@@ -1,0 +1,73 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`armarTicketCaja > caja global: lo copiado de otras PCs por medio y por PC 1`] = `
+"[LOGO]
+doble  I    |       CAJA NOCHE       |
+doble       |       09/12/2026       |
+normal      |               M1 · Impreso 23:50               |
+normal      |            Incluye las cajas de M2             |
+[SEPARADOR]
+doble  N    |EFECTIVO                |
+doble       |Esperado         $73.900|
+doble       |Contado          $73.900|
+doble  N    |Diferencia            $0|
+normal      |                                                |
+doble  N    |CLOVER                  |
+doble       |Esperado         $44.600|
+doble       |Contado       sin contar|
+[SEPARADOR]
+doble  I    |    DIFERENCIA TOTAL    |
+triple      |       $0       |
+doble  N    |         CUADRA         |
+[SEPARADOR]
+normal N    |CONSUMO INTERNO (no se cuenta)                  |
+doble  N    |EMPLEADOS               |
+doble       |                 $49.925|
+[CORTE]"
+`;
+
+exports[`armarTicketCaja > letra grande: esperado / contado / diferencia por medio, diferencia total y consumo interno 1`] = `
+"[LOGO]
+doble  I    |       CAJA NOCHE       |
+doble       |       09/12/2026       |
+normal      |                 Impreso 23:50                  |
+[SEPARADOR]
+doble  N    |EFECTIVO                |
+doble       |Esperado         $63.900|
+doble       |Contado          $63.500|
+doble  N    |Diferencia         -$400|
+normal      |                                                |
+doble  N    |CLOVER                  |
+doble       |Esperado         $44.600|
+doble       |Contado          $44.600|
+doble  N    |Diferencia            $0|
+[SEPARADOR]
+doble  I    |    DIFERENCIA TOTAL    |
+triple      |     -$400      |
+doble  N    |        FALTANTE        |
+[SEPARADOR]
+normal N    |CONSUMO INTERNO (no se cuenta)                  |
+doble  N    |EMPLEADOS               |
+doble       |                 $47.925|
+[CORTE]"
+`;
+
+exports[`armarTicketCaja > reporte de una PC para pasar a la caja global: solo lo del sistema 1`] = `
+"[LOGO]
+doble  I    |       CAJA NOCHE       |
+doble       |       09/12/2026       |
+normal      |               M2 · Impreso 23:50               |
+doble  I    |  PASAR A MOSTRADOR 1   |
+[SEPARADOR]
+doble  N    |EFECTIVO                |
+doble       |                 $63.900|
+doble  N    |CLOVER                  |
+doble       |                 $44.600|
+[SEPARADOR]
+doble  N    |TOTAL           $108.500|
+[SEPARADOR]
+normal N    |CONSUMO INTERNO (no se cuenta)                  |
+doble  N    |EMPLEADOS               |
+doble       |                 $47.925|
+[CORTE]"
+`;

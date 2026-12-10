@@ -1,0 +1,7 @@
+packages:
+  - apps/*
+  - packages/*
+  - e2e
+
+# Versiones fijas: se guarda "1.2.3" y no "^1.2.3" (docs/calidad-codigo.md §6).
+savePrefix: ''
