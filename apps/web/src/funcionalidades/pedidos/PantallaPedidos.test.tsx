@@ -69,6 +69,15 @@ const lineas = () =>
     .map((linea) => linea.textContent);
 const subtotal = () => screen.getByLabelText('Subtotal').textContent;
 
+/** Toca "Cobrar" en la ventana de cobro cuando ya está habilitado (en una PC lenta tarda un instante). */
+async function cobrarEnVentana() {
+  const boton = within(screen.getByRole('dialog')).getByRole('button', { name: 'Cobrar' });
+  await vi.waitFor(() => {
+    expect(boton).toBeEnabled();
+  });
+  await userEvent.click(boton);
+}
+
 describe('Pedidos · cargar un pedido', () => {
   it('sin precios no deja empezar un pedido', () => {
     vi.stubGlobal('fetch', traerPreciosFalso(null));
@@ -443,7 +452,7 @@ describe('Pedidos · confirmar', () => {
     await clic('Cobrar · $ 14.600');
     expect(screen.getByRole('dialog', { name: 'Cobrar M1-003 · $ 14.600' })).toBeInTheDocument();
     await clic('Transferencia MP');
-    await userEvent.click(within(screen.getByRole('dialog')).getByRole('button', { name: 'Cobrar' }));
+    await cobrarEnVentana();
     expect(await screen.findByRole('button', { name: 'Cambiar cobro' })).toBeInTheDocument();
     await clic('Imprimir pedido');
     await vi.waitFor(() => {
@@ -719,7 +728,7 @@ describe('Pedidos · detalle', () => {
     await abrir('M1-001');
     await userEvent.click(within(detalle()).getByRole('button', { name: 'Cobrar' }));
     await clic('Transferencia MP');
-    await userEvent.click(screen.getByRole('button', { name: 'Cobrar' }));
+    await cobrarEnVentana();
     expect(await within(detalle()).findByText('Transferencia MP')).toBeInTheDocument();
     await clic('Marcar como listo →');
     await vi.waitFor(async () => {
