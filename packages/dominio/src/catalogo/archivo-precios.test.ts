@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { z } from 'zod';
 
-import catalogo from '../../../../datos/catalogo-lamadrid.json' with { type: 'json' };
+import catalogo from '../pruebas/catalogo-lamadrid.json' with { type: 'json' };
 
 import { esquemaArchivoPrecios, explicarError } from './archivo-precios.js';
 

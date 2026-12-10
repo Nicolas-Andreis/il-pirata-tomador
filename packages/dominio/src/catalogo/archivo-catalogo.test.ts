@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 
-import catalogoLamadrid from '../../../../datos/catalogo-lamadrid.json' with { type: 'json' };
+import catalogoLamadrid from '../pruebas/catalogo-lamadrid.json' with { type: 'json' };
 import { mensajesDeError } from '../pruebas/mensajes.js';
 
 import { esquemaArchivoCatalogo } from './archivo-catalogo.js';

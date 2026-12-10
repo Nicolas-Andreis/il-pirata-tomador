@@ -1,0 +1,1246 @@
+{
+  "sucursal": "lamadrid",
+  "actualizado": "2026-12-09",
+  "moneda": "ARS",
+  "envio": {
+    "nombre": "Envío",
+    "precio": 1600,
+    "editable": true
+  },
+  "categorias": [
+    {
+      "id": "pizzas",
+      "nombre": "Pizzas",
+      "va_a_cocina": true,
+      "orden": 1
+    },
+    {
+      "id": "empanadas-clasicas",
+      "nombre": "Empanadas clásicas",
+      "va_a_cocina": true,
+      "orden": 2,
+      "grupo": "empanadas",
+      "grupoNombre": "Empanadas"
+    },
+    {
+      "id": "empanadas-especiales",
+      "nombre": "Empanadas especiales",
+      "va_a_cocina": true,
+      "orden": 3,
+      "grupo": "empanadas",
+      "grupoNombre": "Empanadas"
+    },
+    {
+      "id": "combos",
+      "nombre": "Combos",
+      "va_a_cocina": true,
+      "orden": 4
+    },
+    {
+      "id": "burgers",
+      "nombre": "Burgers",
+      "va_a_cocina": true,
+      "orden": 5
+    },
+    {
+      "id": "papas",
+      "nombre": "Papas",
+      "va_a_cocina": true,
+      "orden": 6
+    },
+    {
+      "id": "adicionales",
+      "nombre": "Adicionales",
+      "va_a_cocina": true,
+      "orden": 7
+    },
+    {
+      "id": "gaseosas",
+      "nombre": "Gaseosas",
+      "va_a_cocina": false,
+      "orden": 8
+    },
+    {
+      "id": "aguas",
+      "nombre": "Aguas saborizadas",
+      "va_a_cocina": false,
+      "orden": 9
+    },
+    {
+      "id": "cervezas",
+      "nombre": "Cervezas",
+      "va_a_cocina": false,
+      "orden": 10
+    },
+    {
+      "id": "postres",
+      "nombre": "Postres",
+      "va_a_cocina": false,
+      "orden": 11
+    }
+  ],
+  "productos": [
+    {
+      "id": "pizza-01-muzzarella",
+      "categoria": "pizzas",
+      "numero": 1,
+      "nombre": "Muzzarella",
+      "descripcion": "muzza + oregano",
+      "vegetariana": true,
+      "presentaciones": [
+        {
+          "nombre": "Entera",
+          "precio": 25200
+        },
+        {
+          "nombre": "Media",
+          "precio": 13200
+        }
+      ]
+    },
+    {
+      "id": "pizza-02-fugazza",
+      "categoria": "pizzas",
+      "numero": 2,
+      "nombre": "Fugazza",
+      "descripcion": "muzza + cebolla + oliva",
+      "vegetariana": true,
+      "presentaciones": [
+        {
+          "nombre": "Entera",
+          "precio": 28000
+        },
+        {
+          "nombre": "Media",
+          "precio": 14600
+        }
+      ]
+    },
+    {
+      "id": "pizza-03-napolitana",
+      "categoria": "pizzas",
+      "numero": 3,
+      "nombre": "Napolitana",
+      "descripcion": "muzza + tomate + ajo",
+      "vegetariana": true,
+      "presentaciones": [
+        {
+          "nombre": "Entera",
+          "precio": 28600
+        },
+        {
+          "nombre": "Media",
+          "precio": 14900
+        }
+      ]
+    },
+    {
+      "id": "pizza-04-provolone",
+      "categoria": "pizzas",
+      "numero": 4,
+      "nombre": "Provolone",
+      "descripcion": "muzza + provolone",
+      "vegetariana": true,
+      "presentaciones": [
+        {
+          "nombre": "Entera",
+          "precio": 30300
+        },
+        {
+          "nombre": "Media",
+          "precio": 15700
+        }
+      ]
+    },
+    {
+      "id": "pizza-05-roquefort",
+      "categoria": "pizzas",
+      "numero": 5,
+      "nombre": "Roquefort",
+      "descripcion": "muzza + roqueroft",
+      "vegetariana": true,
+      "presentaciones": [
+        {
+          "nombre": "Entera",
+          "precio": 30300
+        },
+        {
+          "nombre": "Media",
+          "precio": 15700
+        }
+      ]
+    },
+    {
+      "id": "pizza-06-aceitunas",
+      "categoria": "pizzas",
+      "numero": 6,
+      "nombre": "Aceitunas",
+      "descripcion": "muzza + aceitunas verdes",
+      "vegetariana": true,
+      "presentaciones": [
+        {
+          "nombre": "Entera",
+          "precio": 28000
+        },
+        {
+          "nombre": "Media",
+          "precio": 14600
+        }
+      ]
+    },
+    {
+      "id": "pizza-07-muzza-y-jamon",
+      "categoria": "pizzas",
+      "numero": 7,
+      "nombre": "Muzza y Jamon",
+      "descripcion": "muzza + jamon cocido",
+      "vegetariana": false,
+      "presentaciones": [
+        {
+          "nombre": "Entera",
+          "precio": 28600
+        },
+        {
+          "nombre": "Media",
+          "precio": 14900
+        }
+      ]
+    },
+    {
+      "id": "pizza-08-especial",
+      "categoria": "pizzas",
+      "numero": 8,
+      "nombre": "Especial",
+      "descripcion": "muzza + jamon + morrones + aceitunas verdes",
+      "vegetariana": false,
+      "presentaciones": [
+        {
+          "nombre": "Entera",
+          "precio": 31400
+        },
+        {
+          "nombre": "Media",
+          "precio": 16300
+        }
+      ]
+    },
+    {
+      "id": "pizza-09-papa-y-romero",
+      "categoria": "pizzas",
+      "numero": 9,
+      "nombre": "Papa y Romero",
+      "descripcion": "muzza + papa en rodajas + romero + queso sardo",
+      "vegetariana": true,
+      "presentaciones": [
+        {
+          "nombre": "Entera",
+          "precio": 31400
+        },
+        {
+          "nombre": "Media",
+          "precio": 16300
+        }
+      ]
+    },
+    {
+      "id": "pizza-10-j-crudo-y-rucula",
+      "categoria": "pizzas",
+      "numero": 10,
+      "nombre": "J. Crudo y Rucula",
+      "descripcion": "muzza + j. crudo + rucula + tomates cherry + sardo",
+      "vegetariana": false,
+      "presentaciones": [
+        {
+          "nombre": "Entera",
+          "precio": 35300
+        },
+        {
+          "nombre": "Media",
+          "precio": 18200
+        }
+      ]
+    },
+    {
+      "id": "pizza-11-champinones",
+      "categoria": "pizzas",
+      "numero": 11,
+      "nombre": "Champinones",
+      "descripcion": "muzza + jamon + champinones + salsa de morrones",
+      "vegetariana": false,
+      "presentaciones": [
+        {
+          "nombre": "Entera",
+          "precio": 32200
+        },
+        {
+          "nombre": "Media",
+          "precio": 16700
+        }
+      ]
+    },
+    {
+      "id": "pizza-12-alla-cardille",
+      "categoria": "pizzas",
+      "numero": 12,
+      "nombre": "Alla Cardille",
+      "descripcion": "muzza + anchoas",
+      "vegetariana": false,
+      "presentaciones": [
+        {
+          "nombre": "Entera",
+          "precio": 34800
+        },
+        {
+          "nombre": "Media",
+          "precio": 18100
+        }
+      ]
+    },
+    {
+      "id": "pizza-13-alla-matioli",
+      "categoria": "pizzas",
+      "numero": 13,
+      "nombre": "Alla Matioli",
+      "descripcion": "muzza + jamon + aceitunas + morrones + huevo duro",
+      "vegetariana": false,
+      "presentaciones": [
+        {
+          "nombre": "Entera",
+          "precio": 33700
+        },
+        {
+          "nombre": "Media",
+          "precio": 17500
+        }
+      ]
+    },
+    {
+      "id": "pizza-14-huevo-y-cebolla",
+      "categoria": "pizzas",
+      "numero": 14,
+      "nombre": "Huevo y Cebolla",
+      "descripcion": "muzza + huevo revuelo + cebolla",
+      "vegetariana": true,
+      "presentaciones": [
+        {
+          "nombre": "Entera",
+          "precio": 33700
+        },
+        {
+          "nombre": "Media",
+          "precio": 17500
+        }
+      ]
+    },
+    {
+      "id": "pizza-15-palmitos",
+      "categoria": "pizzas",
+      "numero": 15,
+      "nombre": "Palmitos",
+      "descripcion": "muzza + jamon + morrones + palmitos + salsa golf",
+      "vegetariana": false,
+      "presentaciones": [
+        {
+          "nombre": "Entera",
+          "precio": 39600
+        },
+        {
+          "nombre": "Media",
+          "precio": 20500
+        }
+      ]
+    },
+    {
+      "id": "pizza-16-primavera",
+      "categoria": "pizzas",
+      "numero": 16,
+      "nombre": "Primavera",
+      "descripcion": "muzza + lechuga + tomate + mayonesa",
+      "vegetariana": true,
+      "presentaciones": [
+        {
+          "nombre": "Entera",
+          "precio": 33100
+        },
+        {
+          "nombre": "Media",
+          "precio": 17200
+        }
+      ]
+    },
+    {
+      "id": "pizza-17-calabresa",
+      "categoria": "pizzas",
+      "numero": 17,
+      "nombre": "Calabresa",
+      "descripcion": "muzza + calabresa + aceitunas",
+      "vegetariana": false,
+      "presentaciones": [
+        {
+          "nombre": "Entera",
+          "precio": 33600
+        },
+        {
+          "nombre": "Media",
+          "precio": 17500
+        }
+      ]
+    },
+    {
+      "id": "pizza-18-wok-de-vegetales",
+      "categoria": "pizzas",
+      "numero": 18,
+      "nombre": "Wok de Vegetales",
+      "descripcion": "muzza + morrones + zanahorias + berenjena + zuchini + verdeo",
+      "vegetariana": true,
+      "presentaciones": [
+        {
+          "nombre": "Entera",
+          "precio": 33600
+        },
+        {
+          "nombre": "Media",
+          "precio": 17500
+        }
+      ]
+    },
+    {
+      "id": "pizza-19-guiseppe",
+      "categoria": "pizzas",
+      "numero": 19,
+      "nombre": "Guiseppe",
+      "descripcion": "muzza + ajo + perejil + sardo",
+      "vegetariana": true,
+      "presentaciones": [
+        {
+          "nombre": "Entera",
+          "precio": 31400
+        },
+        {
+          "nombre": "Media",
+          "precio": 16400
+        }
+      ]
+    },
+    {
+      "id": "pizza-20-hawaiana",
+      "categoria": "pizzas",
+      "numero": 20,
+      "nombre": "Hawaiana",
+      "descripcion": "muzza + jamon + anana + azucar negra",
+      "vegetariana": false,
+      "presentaciones": [
+        {
+          "nombre": "Entera",
+          "precio": 37900
+        },
+        {
+          "nombre": "Media",
+          "precio": 19600
+        }
+      ]
+    },
+    {
+      "id": "pizza-21-margarita",
+      "categoria": "pizzas",
+      "numero": 21,
+      "nombre": "Margarita",
+      "descripcion": "muzza + tomate cherry + albahaca + aceit. negras + salsa de albahaca",
+      "vegetariana": true,
+      "presentaciones": [
+        {
+          "nombre": "Entera",
+          "precio": 33700
+        },
+        {
+          "nombre": "Media",
+          "precio": 17500
+        }
+      ]
+    },
+    {
+      "id": "pizza-22-alla-reina",
+      "categoria": "pizzas",
+      "numero": 22,
+      "nombre": "Alla Reina",
+      "descripcion": "muzza + roquefort + tomate + jamon + huevo duro + aceitunas",
+      "vegetariana": false,
+      "presentaciones": [
+        {
+          "nombre": "Entera",
+          "precio": 34800
+        },
+        {
+          "nombre": "Media",
+          "precio": 18100
+        }
+      ]
+    },
+    {
+      "id": "pizza-23-cantimpalo",
+      "categoria": "pizzas",
+      "numero": 23,
+      "nombre": "Cantimpalo",
+      "descripcion": "muzza + cantimpalo + aceitunas",
+      "vegetariana": false,
+      "presentaciones": [
+        {
+          "nombre": "Entera",
+          "precio": 33700
+        },
+        {
+          "nombre": "Media",
+          "precio": 17500
+        }
+      ]
+    },
+    {
+      "id": "pizza-24-del-mar",
+      "categoria": "pizzas",
+      "numero": 24,
+      "nombre": "Del Mar",
+      "descripcion": "muzza + camarones al ajillo + salsa golf",
+      "vegetariana": false,
+      "presentaciones": [
+        {
+          "nombre": "Entera",
+          "precio": 38700
+        },
+        {
+          "nombre": "Media",
+          "precio": 20100
+        }
+      ]
+    },
+    {
+      "id": "pizza-25-apio-y-nuez",
+      "categoria": "pizzas",
+      "numero": 25,
+      "nombre": "Apio y Nuez",
+      "descripcion": "muzza + roquefort + apio + nuez + salsa apio",
+      "vegetariana": true,
+      "presentaciones": [
+        {
+          "nombre": "Entera",
+          "precio": 33700
+        },
+        {
+          "nombre": "Media",
+          "precio": 17500
+        }
+      ]
+    },
+    {
+      "id": "pizza-26-pollo",
+      "categoria": "pizzas",
+      "numero": 26,
+      "nombre": "Pollo",
+      "descripcion": "muzza + pollo sazonado",
+      "vegetariana": false,
+      "presentaciones": [
+        {
+          "nombre": "Entera",
+          "precio": 39300
+        },
+        {
+          "nombre": "Media",
+          "precio": 20400
+        }
+      ]
+    },
+    {
+      "id": "pizza-27-panceta-y-verdeo",
+      "categoria": "pizzas",
+      "numero": 27,
+      "nombre": "Panceta y Verdeo",
+      "descripcion": "muzza + panceta + cebolla de verdeo",
+      "vegetariana": false,
+      "presentaciones": [
+        {
+          "nombre": "Entera",
+          "precio": 35300
+        },
+        {
+          "nombre": "Media",
+          "precio": 18400
+        }
+      ]
+    },
+    {
+      "id": "pizza-28-panceta-y-roque",
+      "categoria": "pizzas",
+      "numero": 28,
+      "nombre": "Panceta y Roque",
+      "descripcion": "muzza + roquefort + panceta",
+      "vegetariana": false,
+      "presentaciones": [
+        {
+          "nombre": "Entera",
+          "precio": 35300
+        },
+        {
+          "nombre": "Media",
+          "precio": 18400
+        }
+      ]
+    },
+    {
+      "id": "pizza-29-panceta-y-huevo",
+      "categoria": "pizzas",
+      "numero": 29,
+      "nombre": "Panceta y Huevo",
+      "descripcion": "muzza + panceta ahumada + 6 huevos fritos",
+      "vegetariana": false,
+      "presentaciones": [
+        {
+          "nombre": "Entera",
+          "precio": 38700
+        },
+        {
+          "nombre": "Media",
+          "precio": 20100
+        }
+      ]
+    },
+    {
+      "id": "pizza-30-americana",
+      "categoria": "pizzas",
+      "numero": 30,
+      "nombre": "Americana",
+      "descripcion": "muzza + panceta + cheddar + panceta crocante + 6 h. fritos",
+      "vegetariana": false,
+      "presentaciones": [
+        {
+          "nombre": "Entera",
+          "precio": 40900
+        },
+        {
+          "nombre": "Media",
+          "precio": 21200
+        }
+      ]
+    },
+    {
+      "id": "pizza-31-cuatro-quesos",
+      "categoria": "pizzas",
+      "numero": 31,
+      "nombre": "Cuatro Quesos",
+      "descripcion": "muzza + provolone + roquefort + parmesano",
+      "vegetariana": true,
+      "presentaciones": [
+        {
+          "nombre": "Entera",
+          "precio": 38100
+        },
+        {
+          "nombre": "Media",
+          "precio": 19800
+        }
+      ]
+    },
+    {
+      "id": "pizza-32-pepperoni",
+      "categoria": "pizzas",
+      "numero": 32,
+      "nombre": "Pepperoni",
+      "descripcion": "muzza + pepperoni",
+      "vegetariana": false,
+      "presentaciones": [
+        {
+          "nombre": "Entera",
+          "precio": 33700
+        },
+        {
+          "nombre": "Media",
+          "precio": 17500
+        }
+      ]
+    },
+    {
+      "id": "pizza-33-fugazza-al-pesto",
+      "categoria": "pizzas",
+      "numero": 33,
+      "nombre": "Fugazza al Pesto",
+      "descripcion": "muzza + cebolla + salsa pesto",
+      "vegetariana": true,
+      "presentaciones": [
+        {
+          "nombre": "Entera",
+          "precio": 28600
+        },
+        {
+          "nombre": "Media",
+          "precio": 14900
+        }
+      ]
+    },
+    {
+      "id": "pizza-34-verdura",
+      "categoria": "pizzas",
+      "numero": 34,
+      "nombre": "Verdura",
+      "descripcion": "muzza + acelga + salsa blanca + queso sardo",
+      "vegetariana": true,
+      "presentaciones": [
+        {
+          "nombre": "Entera",
+          "precio": 33700
+        },
+        {
+          "nombre": "Media",
+          "precio": 17500
+        }
+      ]
+    },
+    {
+      "id": "pizza-35-salchicha",
+      "categoria": "pizzas",
+      "numero": 35,
+      "nombre": "Salchicha",
+      "descripcion": "muzza + salchicha ahumada + salsa cheddar",
+      "vegetariana": false,
+      "presentaciones": [
+        {
+          "nombre": "Entera",
+          "precio": 33700
+        },
+        {
+          "nombre": "Media",
+          "precio": 17500
+        }
+      ]
+    },
+    {
+      "id": "pizza-36-argenta",
+      "categoria": "pizzas",
+      "numero": 36,
+      "nombre": "Argenta",
+      "descripcion": "muzza + ternera desmechada + salsa criolla + provolone",
+      "vegetariana": false,
+      "presentaciones": [
+        {
+          "nombre": "Entera",
+          "precio": 39300
+        },
+        {
+          "nombre": "Media",
+          "precio": 20400
+        }
+      ]
+    },
+    {
+      "id": "pizza-37-cerdo-y-bbq",
+      "categoria": "pizzas",
+      "numero": 37,
+      "nombre": "Cerdo y BBQ",
+      "descripcion": "muzza + bondiola + salsa barbacoa",
+      "vegetariana": false,
+      "presentaciones": [
+        {
+          "nombre": "Entera",
+          "precio": 39300
+        },
+        {
+          "nombre": "Media",
+          "precio": 20400
+        }
+      ]
+    },
+    {
+      "id": "pizza-38-a-tu-gusto",
+      "categoria": "pizzas",
+      "numero": 38,
+      "nombre": "A tu Gusto",
+      "descripcion": "2 porciones de cada variedad completando las 8 de una pizza.",
+      "vegetariana": false,
+      "presentaciones": [
+        {
+          "nombre": "Entera",
+          "precio": 42000
+        },
+        {
+          "nombre": "Media",
+          "precio": 21800
+        }
+      ]
+    },
+    {
+      "id": "emp-jamon-y-queso-cla",
+      "categoria": "empanadas-clasicas",
+      "nombre": "Emp. Jamon y Queso",
+      "descripcion": "Jamon cocido con queso muzzarella.",
+      "vegetariana": false,
+      "precio": 3100
+    },
+    {
+      "id": "emp-carne-cla",
+      "categoria": "empanadas-clasicas",
+      "nombre": "Emp. Carne",
+      "descripcion": "Carne vacuna, cebolla, morron, verdeo, aceitunas y huevo duro.",
+      "vegetariana": false,
+      "precio": 3100
+    },
+    {
+      "id": "emp-carne-picante-cla",
+      "categoria": "empanadas-clasicas",
+      "nombre": "Emp. Carne Picante",
+      "descripcion": "Carne vacuna, cebolla, morron, verdeo, aceitunas, huevo duro y aji picante.",
+      "vegetariana": false,
+      "precio": 3100
+    },
+    {
+      "id": "emp-pollo-cla",
+      "categoria": "empanadas-clasicas",
+      "nombre": "Emp. Pollo",
+      "descripcion": "Pechuga de pollo cocinado junto a morron, verdeo, cebolla y base de especias.",
+      "vegetariana": false,
+      "precio": 3100
+    },
+    {
+      "id": "emp-capresse-cla",
+      "categoria": "empanadas-clasicas",
+      "nombre": "Emp. Capresse",
+      "descripcion": "Queso muzzarella, tomate, albahaca, aceitunas negras.",
+      "vegetariana": true,
+      "precio": 3100
+    },
+    {
+      "id": "emp-humita-cla",
+      "categoria": "empanadas-clasicas",
+      "nombre": "Emp. Humita",
+      "descripcion": "Queso muzzarella, choclo amarillo, morron, verdeo, crema y queso sardo.",
+      "vegetariana": true,
+      "precio": 3100
+    },
+    {
+      "id": "emp-cebolla-y-queso-cla",
+      "categoria": "empanadas-clasicas",
+      "nombre": "Emp. Cebolla y Queso",
+      "descripcion": "Perfecta union de cebolla rehogada, oregano y queso muzzarella.",
+      "vegetariana": true,
+      "precio": 3100
+    },
+    {
+      "id": "emp-roquefort-cla",
+      "categoria": "empanadas-clasicas",
+      "nombre": "Emp. Roquefort",
+      "descripcion": "Queso muzzarella y roquefort.",
+      "vegetariana": true,
+      "precio": 3100
+    },
+    {
+      "id": "emp-wok-de-vegetales-cla",
+      "categoria": "empanadas-clasicas",
+      "nombre": "Emp. Wok de Vegetales",
+      "descripcion": "Queso muzzarella con wok de morron de tres colores, zanahoria, zuchinni, berenjena, cebolla.",
+      "vegetariana": true,
+      "precio": 3100
+    },
+    {
+      "id": "emp-verdura-cla",
+      "categoria": "empanadas-clasicas",
+      "nombre": "Emp. Verdura",
+      "descripcion": "Acelga precocida, salsa blanca, morron fresco y queso muzzarella.",
+      "vegetariana": true,
+      "precio": 3100
+    },
+    {
+      "id": "emp-carne-a-cuchillo-esp",
+      "categoria": "empanadas-especiales",
+      "nombre": "Emp. Carne a Cuchillo",
+      "descripcion": "Carne vacuna cortada a cuchillo, cebolla, morron, verdeo, aceitunas y huevo duro.",
+      "vegetariana": false,
+      "precio": 3500
+    },
+    {
+      "id": "emp-pastora-esp",
+      "categoria": "empanadas-especiales",
+      "nombre": "Emp. Pastora",
+      "descripcion": "Pechuga de pollo con salsa a base de crema de leche, ketchup, jamon cocido, queso sardo y perejil.",
+      "vegetariana": false,
+      "precio": 3500
+    },
+    {
+      "id": "emp-pollo-y-cheddar-esp",
+      "categoria": "empanadas-especiales",
+      "nombre": "Emp. Pollo y Cheddar",
+      "descripcion": "Pechuga de pollo, cubos de panceta, salsa Barbacoa y mucho cheddar.",
+      "vegetariana": false,
+      "precio": 3500
+    },
+    {
+      "id": "emp-cerdo-barbacoa-esp",
+      "categoria": "empanadas-especiales",
+      "nombre": "Emp. Cerdo Barbacoa",
+      "descripcion": "Bondiola de cerdo desmechada, cebolla, morron y salsa barbacoa.",
+      "vegetariana": false,
+      "precio": 3500
+    },
+    {
+      "id": "emp-chesseburger-esp",
+      "categoria": "empanadas-especiales",
+      "nombre": "Emp. Chesseburger",
+      "descripcion": "Hamburguesa, panceta ahumada, cebolla reahogada y queso cheddar.",
+      "vegetariana": false,
+      "precio": 3500
+    },
+    {
+      "id": "emp-vacio-chimi-y-provo-esp",
+      "categoria": "empanadas-especiales",
+      "nombre": "Emp. Vacio, Chimi y Provo",
+      "descripcion": "Carne desmechada luego de 5 horas de coccion. Combinada con queso provolone y salsa chimichurri.",
+      "vegetariana": false,
+      "precio": 3500
+    },
+    {
+      "id": "emp-salchicha-y-cheddar-esp",
+      "categoria": "empanadas-especiales",
+      "nombre": "Emp. Salchicha y Cheddar",
+      "descripcion": "Salchicha tipo Viena troceada cubierta de queso cheddar.",
+      "vegetariana": false,
+      "precio": 3500
+    },
+    {
+      "id": "emp-panceta-y-verdeo-esp",
+      "categoria": "empanadas-especiales",
+      "nombre": "Emp. Panceta y Verdeo",
+      "descripcion": "Queso muzarella, panceta ahumada y salsa de verdeo.",
+      "vegetariana": false,
+      "precio": 3500
+    },
+    {
+      "id": "combos-combo-pirata",
+      "categoria": "combos",
+      "nombre": "Combo Pirata",
+      "precio": 20300,
+      "descripcion": "Hamburguesa de 120 gr de carne + jamon + queso + lechuga + tomate + huevo frito + papas fritas."
+    },
+    {
+      "id": "combos-combo-barbacoa",
+      "categoria": "combos",
+      "nombre": "Combo Barbacoa",
+      "precio": 21100,
+      "descripcion": "Hamburguesa de 120 gr de carne + cheddar + cebolla caramelizada + panceta + salsa barbacoa + papas fritas."
+    },
+    {
+      "id": "combos-combo-inmortal",
+      "categoria": "combos",
+      "nombre": "Combo Inmortal",
+      "precio": 23100,
+      "descripcion": "Doble hamburguesa de 120 gr de carne + cheddar + cebolla caramelizada + panceta + huevo frito + papas fritas."
+    },
+    {
+      "id": "burgers-burger-pirata",
+      "categoria": "burgers",
+      "nombre": "Burger Pirata",
+      "precio": 16500,
+      "descripcion": "Hamburguesa de 120 gr de carne + jamon + queso + lechuga + tomate + huevo frito. Sin papas."
+    },
+    {
+      "id": "burgers-burger-barbacoa",
+      "categoria": "burgers",
+      "nombre": "Burger Barbacoa",
+      "precio": 17000,
+      "descripcion": "Hamburguesa de 120 gr de carne + cheddar + cebolla caramelizada + panceta + salsa barbacoa. Sin papas."
+    },
+    {
+      "id": "burgers-burger-inmortal",
+      "categoria": "burgers",
+      "nombre": "Burger Inmortal",
+      "precio": 19300,
+      "descripcion": "Doble hamburguesa de 120 gr de carne + cheddar + cebolla caramelizada + panceta + huevo frito. Sin papas."
+    },
+    {
+      "id": "papas-papas-fritas",
+      "categoria": "papas",
+      "nombre": "Papas Fritas",
+      "precio": 10000,
+      "descripcion": "papas bastón"
+    },
+    {
+      "id": "papas-papas-piratas",
+      "categoria": "papas",
+      "nombre": "Papas Piratas",
+      "precio": 11700,
+      "descripcion": "papas + cheddar + panceta"
+    },
+    {
+      "id": "adicionales-adicional",
+      "categoria": "adicionales",
+      "nombre": "Adicional",
+      "precio": 4600
+    },
+    {
+      "id": "adicionales-1-2-adicional",
+      "categoria": "adicionales",
+      "nombre": "1/2 Adicional",
+      "precio": 2300
+    },
+    {
+      "id": "adicionales-adic-muzza",
+      "categoria": "adicionales",
+      "nombre": "Adic. Muzza",
+      "precio": 8300
+    },
+    {
+      "id": "adicionales-adic-panceta",
+      "categoria": "adicionales",
+      "nombre": "Adic. Panceta",
+      "precio": 5600
+    },
+    {
+      "id": "adicionales-1-2-adic-panceta",
+      "categoria": "adicionales",
+      "nombre": "1/2 Adic. Panceta",
+      "precio": 2800
+    },
+    {
+      "id": "adicionales-adic-h-frito",
+      "categoria": "adicionales",
+      "nombre": "Adic. H Frito",
+      "precio": 6000
+    },
+    {
+      "id": "adicionales-1-2-adic-h-frito",
+      "categoria": "adicionales",
+      "nombre": "1/2 Adic. H Frito",
+      "precio": 3000
+    },
+    {
+      "id": "adicionales-adicional-papas-pirata",
+      "categoria": "adicionales",
+      "nombre": "Adicional Papas Pirata",
+      "precio": 1700
+    },
+    {
+      "id": "gaseosas-coca-cola-500-cc",
+      "categoria": "gaseosas",
+      "nombre": "Coca Cola 500 cc",
+      "precio": 3200
+    },
+    {
+      "id": "gaseosas-coca-cola-zero-500-cc",
+      "categoria": "gaseosas",
+      "nombre": "Coca Cola Zero 500 cc",
+      "precio": 3200
+    },
+    {
+      "id": "gaseosas-fanta-500-cc",
+      "categoria": "gaseosas",
+      "nombre": "Fanta 500 cc",
+      "precio": 3200
+    },
+    {
+      "id": "gaseosas-schweppes-pomelo-500-cc",
+      "categoria": "gaseosas",
+      "nombre": "Schweppes Pomelo 500 cc",
+      "precio": 3200
+    },
+    {
+      "id": "gaseosas-sprite-500-cc",
+      "categoria": "gaseosas",
+      "nombre": "Sprite 500 cc",
+      "precio": 3200
+    },
+    {
+      "id": "gaseosas-sprite-zero-500-cc",
+      "categoria": "gaseosas",
+      "nombre": "Sprite Zero 500 cc",
+      "precio": 3200
+    },
+    {
+      "id": "gaseosas-coca-cola-1-5-l",
+      "categoria": "gaseosas",
+      "nombre": "Coca Cola 1,5 L",
+      "precio": 6600
+    },
+    {
+      "id": "gaseosas-fanta-1-5-l",
+      "categoria": "gaseosas",
+      "nombre": "Fanta 1,5 L",
+      "precio": 6600
+    },
+    {
+      "id": "gaseosas-schweppes-pomelo-1-5-l",
+      "categoria": "gaseosas",
+      "nombre": "Schweppes Pomelo 1,5 L",
+      "precio": 6600
+    },
+    {
+      "id": "gaseosas-sprite-1-5-l",
+      "categoria": "gaseosas",
+      "nombre": "Sprite 1,5 L",
+      "precio": 6600
+    },
+    {
+      "id": "gaseosas-sprite-zero-1-5-l",
+      "categoria": "gaseosas",
+      "nombre": "Sprite Zero 1,5 L",
+      "precio": 6600
+    },
+    {
+      "id": "aguas-aquarius-manzana-500-cc",
+      "categoria": "aguas",
+      "nombre": "Aquarius Manzana 500 cc",
+      "precio": 3200
+    },
+    {
+      "id": "aguas-aquarius-manzana-1-5-l",
+      "categoria": "aguas",
+      "nombre": "Aquarius Manzana 1,5 L",
+      "precio": 6600
+    },
+    {
+      "id": "aguas-aquarius-naranja-500-cc",
+      "categoria": "aguas",
+      "nombre": "Aquarius Naranja 500 cc",
+      "precio": 3200
+    },
+    {
+      "id": "aguas-aquarius-naranja-1-5-l",
+      "categoria": "aguas",
+      "nombre": "Aquarius Naranja 1,5 L",
+      "precio": 6600
+    },
+    {
+      "id": "aguas-aquarius-pera-500-cc",
+      "categoria": "aguas",
+      "nombre": "Aquarius Pera 500 cc",
+      "precio": 3200
+    },
+    {
+      "id": "aguas-aquarius-pera-1-5-l",
+      "categoria": "aguas",
+      "nombre": "Aquarius Pera 1,5 L",
+      "precio": 6600
+    },
+    {
+      "id": "aguas-aquarius-pomelo-500-cc",
+      "categoria": "aguas",
+      "nombre": "Aquarius Pomelo 500 cc",
+      "precio": 3200
+    },
+    {
+      "id": "aguas-aquarius-pomelo-1-5-l",
+      "categoria": "aguas",
+      "nombre": "Aquarius Pomelo 1,5 L",
+      "precio": 6600
+    },
+    {
+      "id": "cervezas-schneider-473-cc",
+      "categoria": "cervezas",
+      "nombre": "Schneider 473 cc",
+      "precio": 3600
+    },
+    {
+      "id": "cervezas-schneider-710-cc",
+      "categoria": "cervezas",
+      "nombre": "Schneider 710 cc",
+      "precio": 5500
+    },
+    {
+      "id": "cervezas-heineken-473-cc",
+      "categoria": "cervezas",
+      "nombre": "Heineken 473 cc",
+      "precio": 5400
+    },
+    {
+      "id": "cervezas-heineken-710-cc",
+      "categoria": "cervezas",
+      "nombre": "Heineken 710 cc",
+      "precio": 8400
+    },
+    {
+      "id": "cervezas-heineken-sin-alcohol-473-cc",
+      "categoria": "cervezas",
+      "nombre": "Heineken sin alcohol 473 cc",
+      "precio": 5400
+    },
+    {
+      "id": "cervezas-imperial-473-cc",
+      "categoria": "cervezas",
+      "nombre": "Imperial 473 cc",
+      "precio": 3600
+    },
+    {
+      "id": "cervezas-imperial-710-cc",
+      "categoria": "cervezas",
+      "nombre": "Imperial 710 cc",
+      "precio": 5500
+    },
+    {
+      "id": "cervezas-imperial-variedades-473-cc",
+      "categoria": "cervezas",
+      "nombre": "Imperial variedades 473 cc",
+      "precio": 3700,
+      "variantes": ["IPA", "Roja", "Negra"]
+    },
+    {
+      "id": "postres-franui",
+      "categoria": "postres",
+      "nombre": "Franuí",
+      "precio": 11000,
+      "descripcion": "Frambuesas con chocolate."
+    },
+    {
+      "id": "postres-flan-casero",
+      "categoria": "postres",
+      "nombre": "Flan casero",
+      "precio": 4000,
+      "descripcion": "Flan casero"
+    },
+    {
+      "id": "postres-porcion-de-torta",
+      "categoria": "postres",
+      "nombre": "Porción de Torta",
+      "precio": 9000,
+      "variantes": ["Tiramisú", "Chocotorta", "Matilda", "Balcarce", "Cheese Cake"]
+    },
+    {
+      "id": "postres-mousse",
+      "categoria": "postres",
+      "nombre": "Mousse",
+      "precio": 4000
+    },
+    {
+      "id": "postres-helado",
+      "categoria": "postres",
+      "nombre": "Helado",
+      "precio": 10000,
+      "descripcion": "Pote de helado",
+      "variantes": [
+        "Aguila Granizado",
+        "Bon o Bon",
+        "Chocotorta",
+        "Cofler Block",
+        "Rocklets",
+        "Choco Alpino",
+        "Frutilla Francesa"
+      ]
+    },
+    {
+      "id": "postres-bites",
+      "categoria": "postres",
+      "nombre": "Bites",
+      "precio": 13000,
+      "descripcion": "Bites",
+      "variantes": ["Bon o Bon", "Block"]
+    },
+    {
+      "id": "postres-barrita-aguila",
+      "categoria": "postres",
+      "nombre": "Barrita Aguila",
+      "precio": 3500,
+      "descripcion": "Barrita Aguila",
+      "variantes": ["Pistacho", "Americana"]
+    },
+    {
+      "id": "postres-alfajor-bon-o-bon",
+      "categoria": "postres",
+      "nombre": "Alfajor Bon o Bon",
+      "precio": 5000,
+      "descripcion": "Alfajor Bon o Bon"
+    }
+  ],
+  "_nota_grupos": "Categorias con el mismo 'grupo' se muestran juntas en el tomador (ej. Empanadas: clasicas y especiales, cada una con su precio)."
+}
